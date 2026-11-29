@@ -1,74 +1,36 @@
-# Literature Alert - daily - 2026-11-28
+# Literature Alert - daily - 2026-11-29
 
 ## Summary
 
-- Items selected: 0
-- Data sources: missing
+- Items selected: 1
+- Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-11-28T08:09:09Z
-- 检索起点 since_date: 2026-08-30T08:09:09Z
-- 检索截止 until_date: 2026-11-28T08:09:09Z
+- 本次运行时间: 2026-11-29T07:44:47Z
+- 检索起点 since_date: 2026-08-31T07:44:47Z
+- 检索截止 until_date: 2026-11-29T07:44:47Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 228
-- 最终推送数: 0
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
+- 候选文献数: 209
+- 最终推送数: 1
+- selected_topic_distribution: {'academic_publishing': 1, 'technology_frontier': 1}
+- selected_journal_distribution: {'Journal of the Association for Information Science and Technology': 1}
 
-## 暂无符合条件的文献
+## 1. Large language models for post‐publication peer review: Evidence from expert recommendations and citation indicators
 
-暂无符合筛选条件的高质量期刊论文。
+- 标题: Large language models for post‐publication peer review: Evidence from expert recommendations and citation indicators
+- 作者: Mengjia Wu, Yi Zhang, Robin Haunschild, Lutz Bornmann
+- 年份: 2026
+- 期刊或来源: Journal of the Association for Information Science and Technology
+- DOI: 10.1002/asi.70139
+- URL: https://openalex.org/W7155102286
+- 摘要: Assessing scientific research quality is essential to scholarly communication, yet conventional approaches face limitations in scalability, subjectivity, and timeliness. This study examines whether large language models (LLMs) can support post‐publication peer‐review tasks by benchmarking against expert judgments and citation‐based indicators. Using H1 Connect, a post‐publication peer‐review platform, we construct two tasks: article recommendation (Task 1, coarse‐grained) and recommended article rating, classifications, and expert‐style commenting (Task 2, fine‐grained). Models including BERT variants (BERT, SciBERT, BioBERT, PubMedBERT, SentenceBERT, and RoBERTa), general‐purpose LLMs (GPT‐4o‐mini, Llama 3.3‐70B, Qwen3‐235B, Gemini 2.5 Flash‐Lite, and DeepSeek V3.1), and reasoning‐oriented LLMs (GPT‐o3‐mini, GPT‐5, and DeepSeek R1) are evaluated under zero‐shot, few‐shot, and supervised fine‐tuning strategies. Accuracy‐wise, the best‐performing model in Task 1 achieves above 0.8 under supervised fine‐tuning, with precision and recall exceeding 0.8 for both the recommended and not recommended classes, while Task 2 remains below 0.5. Few‐shot generally provides modest improvements over zero‐shot, while supervised training performs best. Model outputs show positive but moderate correlations with citation indicators, reaching 0.63 (rank‐biserial) in Task 1 and 0.45 (Spearman) in Task 2. Overall, these findings suggest that current LLMs have the potential to assist coarse screening workflows but should not yet replace expert evaluation.
+- 引用量: 3
+- 数据来源: crossref+openalex
+- 推荐理由: priority B with score 73; matched topic academic_publishing; citation count 3
+- 与出版研究的关系: Relevant to scholarly publishing, journal governance, peer review, open access, or research integrity.
+- 阅读优先级: B (score: 73)
+- Matched topics: academic_publishing, technology_frontier
+- Category: academic_publishing
 
-## 诊断摘要
+## Compliance Note
 
-- loaded_journal_zh_count: 40
-- loaded_journal_en_count: 54
-- journal_whitelist_discovery_count: 94
-- fetched_from_openalex_journal_count: 228
-- fetched_from_semantic_scholar_count: 0
-- candidate_total_before_filter: 228
-- time_window_strategy: fallback_backfill_days
-- since_date: 2026-08-30T08:09:09Z
-- until_date: 2026-11-28T08:09:09Z
-- fallback_backfill_days: 90
-- current_run_started_at: 2026-11-28T08:09:09Z
-- per_query: 8
-- candidate_pool_size: 228
-- after_hard_filter_count: 227
-- after_topic_filter_count: 48
-- after_score_filter_count: 6
-- after_duplicate_filter_count: 0
-- final_email_record_count: 0
-- target_records: 10
-- max_records: 12
-- matched_topics_count: 48
-- matched_topics_distribution: {'academic_publishing': 14, 'technology_frontier': 19, 'management_transfer': 16, 'digital_publishing': 1, 'transferable_management_communication': 4, 'publishing_management': 1}
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
-- duplicate_or_already_pushed_count: 12
-- blocked_by_score_threshold_count: 222
-- blocked_by_missing_journal_count: 0
-- blocked_by_uncategorized_count: 180
-- blocked_by_crossref_only_count: 0
-- blocked_by_document_type_count: 0
-- blocked_by_exclusion_rules_count: 1
-- blocked_by_future_date_count: 0
-
-### Top Uncategorized Records
-
-title | journal | source_api
---- | --- | ---
-Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar
-Who Vouches for the Data? | Learned Publishing | crossref+openalex+semantic_scholar
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Seeking Publication: Aspirational Labor and the Fiction Submission Process | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-
-### Top Filtered Records
-
-title | journal | source_api | matched_topics | score | block_reason
---- | --- | --- | --- | --- | ---
-Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Who Vouches for the Data? | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Global AI Impact in the Era of Intelligent Paradigm: A Perspective from Research Papers | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
-Internationalization of Vietnam’s Academic Journals: Readiness and Prospects | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing,management_transfer | 51 | blocked by score threshold
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 33 | uncategorized
+This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
