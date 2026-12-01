@@ -1,74 +1,36 @@
-# Literature Alert - weekly - 2026-11-30
+# Literature Alert - daily - 2026-12-01
 
 ## Summary
 
-- Items selected: 0
-- Data sources: missing
+- Items selected: 1
+- Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-11-30T09:38:17Z
-- 检索起点 since_date: 2026-06-03T09:38:17Z
-- 检索截止 until_date: 2026-11-30T09:38:17Z
-- 时间窗口策略: lookback_days
-- 候选文献数: 205
-- 最终推送数: 0
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
+- 本次运行时间: 2026-12-01T16:18:32Z
+- 检索起点 since_date: 2026-09-02T16:18:32Z
+- 检索截止 until_date: 2026-12-01T16:18:32Z
+- 时间窗口策略: fallback_backfill_days
+- 候选文献数: 228
+- 最终推送数: 1
+- selected_topic_distribution: {'academic_publishing': 1, 'technology_frontier': 1}
+- selected_journal_distribution: {'Management Science': 1}
 
-## 暂无符合条件的文献
+## 1. Data-Innovation Complementarity and Firm Growth
 
-本周暂无符合筛选条件的高质量期刊论文。
+- 标题: Data-Innovation Complementarity and Firm Growth
+- 作者: Anastassia Fedyk, Orlando Gomes, Roxana Mihet, Kumar Rishabh
+- 年份: 2026
+- 期刊或来源: Management Science
+- DOI: 10.1287/mnsc.2025.05255
+- URL: https://openalex.org/W4386973526
+- 摘要: Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and largely avoid the postregulatory contraction in assets and market value observed among low-complementarity firms. Mechanism tests show that both groups increase attention to data security, but only high-complementarity firms redeploy security specialists and reuse data-security knowledge in nonsecurity patents. We show why organization matters in the data economy: data governance creates innovation and resilience when data-security expertise becomes reusable innovation capital. This paper has been accepted by Lin William Cong for the Special Issue on AI for Finance and Business Decisions. Funding: R. Mihet acknowledges generous financial support for this project from The Sandoz Family Foundation – Monique de Meuron Programme. Additional support was provided by the Swiss Finance Institute and the University of Lausanne for conference travel to present the research, and the University of Neuchâtel for open access publication costs. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05255 .
+- 引用量: 8
+- 数据来源: crossref+openalex
+- 推荐理由: priority B with score 68; matched topic academic_publishing; citation count 8
+- 与出版研究的关系: Relevant to scholarly publishing, journal governance, peer review, open access, or research integrity.
+- 阅读优先级: B (score: 68)
+- Matched topics: academic_publishing, technology_frontier
+- Category: digital_publishing
 
-## 诊断摘要
+## Compliance Note
 
-- loaded_journal_zh_count: 40
-- loaded_journal_en_count: 54
-- journal_whitelist_discovery_count: 94
-- fetched_from_openalex_journal_count: 204
-- fetched_from_semantic_scholar_count: 0
-- candidate_total_before_filter: 205
-- time_window_strategy: lookback_days
-- since_date: 2026-06-03T09:38:17Z
-- until_date: 2026-11-30T09:38:17Z
-- fallback_backfill_days: 
-- current_run_started_at: 2026-11-30T09:38:17Z
-- per_query: 8
-- candidate_pool_size: 205
-- after_hard_filter_count: 203
-- after_topic_filter_count: 42
-- after_score_filter_count: 7
-- after_duplicate_filter_count: 0
-- final_email_record_count: 0
-- target_records: 20
-- max_records: 30
-- matched_topics_count: 42
-- matched_topics_distribution: {'technology_frontier': 17, 'academic_publishing': 14, 'management_transfer': 11, 'digital_publishing': 2, 'transferable_management_communication': 3, 'publishing_management': 1}
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
-- duplicate_or_already_pushed_count: 1
-- blocked_by_score_threshold_count: 198
-- blocked_by_missing_journal_count: 0
-- blocked_by_uncategorized_count: 163
-- blocked_by_crossref_only_count: 0
-- blocked_by_document_type_count: 0
-- blocked_by_exclusion_rules_count: 2
-- blocked_by_future_date_count: 0
-
-### Top Uncategorized Records
-
-title | journal | source_api
---- | --- | ---
-Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar
-Who Vouches for the Data? | Learned Publishing | crossref+openalex+semantic_scholar
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Seeking Publication: Aspirational Labor and the Fiction Submission Process | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-
-### Top Filtered Records
-
-title | journal | source_api | matched_topics | score | block_reason
---- | --- | --- | --- | --- | ---
-From Perception to Practice: Chinese Researchers' Engagement With Generative AI | Learned Publishing | crossref+openalex | technology_frontier | 55 | blocked by score threshold
-Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Who Vouches for the Data? | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Can Silent Retraction Fully Erase Traces of Chinese Misconduct Papers? An Investigation Into NSFC ‐Disclosed Academic Misconduct Cases | Learned Publishing | crossref+openalex+semantic_scholar | academic_publishing | 59 | blocked by score threshold
-Affiliation Matters! A Mixed‐Method Study of Barriers to Open Access Publishing for Researchers With Weak Institutional Ties | Learned Publishing | crossref+openalex+semantic_scholar | academic_publishing | 59 | blocked by score threshold
+This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
