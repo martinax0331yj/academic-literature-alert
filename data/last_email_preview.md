@@ -1,74 +1,36 @@
-# Literature Alert - daily - 2026-12-02
+# Literature Alert - daily - 2026-12-04
 
 ## Summary
 
-- Items selected: 0
-- Data sources: missing
+- Items selected: 1
+- Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-02T21:45:34Z
-- 检索起点 since_date: 2026-09-03T21:45:34Z
-- 检索截止 until_date: 2026-12-02T21:45:34Z
+- 本次运行时间: 2026-12-04T01:15:16Z
+- 检索起点 since_date: 2026-09-05T01:15:16Z
+- 检索截止 until_date: 2026-12-04T01:15:16Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 228
-- 最终推送数: 0
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
+- 候选文献数: 229
+- 最终推送数: 1
+- selected_topic_distribution: {'academic_publishing': 1}
+- selected_journal_distribution: {'Learned Publishing': 1}
 
-## 暂无符合条件的文献
+## 1. When Researchers Pay to Publish: Results From a Survey on Open Access APCs in Four Countries
 
-暂无符合筛选条件的高质量期刊论文。
+- 标题: When Researchers Pay to Publish: Results From a Survey on Open Access APCs in Four Countries
+- 作者: Osvaldo Gallardo, Matías Federico Milia, André Luiz Appel, Grip-APC Team, Francois van Schalkwyk
+- 年份: 2026
+- 期刊或来源: Learned Publishing
+- DOI: 10.1002/leap.2134
+- URL: https://openalex.org/W4403577672
+- 摘要: This article provides an empirical overview of the impact and practices of Open Access (OA) Article Processing Charges (APCs) among researchers in Argentina, Brazil, Mexico, and South Africa. The data was collected from 13,577 researchers through an online questionnaire. The analysis compares the practice of publishing in journals that require APCs across the four countries and across scientific fields. It also presents findings on the maximum APCs paid by researchers as well as payment methods and strategies. We find both overlaps and differences across the national systems and scientific fields examined. Findings show that APCs have become a factor in the publishing practices of the researchers surveyed and present a barrier to participation in OA scholarly publishing models that rely on APCs. Such barriers, in turn, introduce asymmetries in the scholarly publishing landscape and, by implication, into global science. This study lays the groundwork for further analysis of asymmetries in global scientific publishing, funding access, and researchers' experiences and perceptions of an increasingly embedded commercial OA model of scientific dissemination.
+- 引用量: 17
+- 数据来源: crossref+openalex
+- 推荐理由: priority B with score 71; matched topic academic_publishing; citation count 17
+- 与出版研究的关系: Relevant to scholarly publishing, journal governance, peer review, open access, or research integrity.
+- 阅读优先级: B (score: 71)
+- Matched topics: academic_publishing
+- Category: academic_publishing
 
-## 诊断摘要
+## Compliance Note
 
-- loaded_journal_zh_count: 40
-- loaded_journal_en_count: 54
-- journal_whitelist_discovery_count: 94
-- fetched_from_openalex_journal_count: 228
-- fetched_from_semantic_scholar_count: 0
-- candidate_total_before_filter: 228
-- time_window_strategy: fallback_backfill_days
-- since_date: 2026-09-03T21:45:34Z
-- until_date: 2026-12-02T21:45:34Z
-- fallback_backfill_days: 90
-- current_run_started_at: 2026-12-02T21:45:34Z
-- per_query: 8
-- candidate_pool_size: 228
-- after_hard_filter_count: 226
-- after_topic_filter_count: 47
-- after_score_filter_count: 8
-- after_duplicate_filter_count: 0
-- final_email_record_count: 0
-- target_records: 10
-- max_records: 12
-- matched_topics_count: 47
-- matched_topics_distribution: {'technology_frontier': 17, 'academic_publishing': 16, 'management_transfer': 17, 'digital_publishing': 1, 'publishing_management': 1, 'transferable_management_communication': 3}
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
-- duplicate_or_already_pushed_count: 12
-- blocked_by_score_threshold_count: 220
-- blocked_by_missing_journal_count: 0
-- blocked_by_uncategorized_count: 181
-- blocked_by_crossref_only_count: 0
-- blocked_by_document_type_count: 0
-- blocked_by_exclusion_rules_count: 2
-- blocked_by_future_date_count: 0
-
-### Top Uncategorized Records
-
-title | journal | source_api
---- | --- | ---
-Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar
-Who Vouches for the Data? | Learned Publishing | crossref+openalex+semantic_scholar
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Seeking Publication: Aspirational Labor and the Fiction Submission Process | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-
-### Top Filtered Records
-
-title | journal | source_api | matched_topics | score | block_reason
---- | --- | --- | --- | --- | ---
-Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Who Vouches for the Data? | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Global AI Impact in the Era of Intelligent Paradigm: A Perspective from Research Papers | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
-Internationalization of Vietnam’s Academic Journals: Readiness and Prospects | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing,management_transfer | 51 | blocked by score threshold
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 33 | uncategorized
+This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
