@@ -1,13 +1,13 @@
-# Literature Alert - daily - 2026-12-06
+# Literature Alert - daily - 2026-12-07
 
 ## Summary
 
 - Items selected: 0
 - Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-06T07:52:50Z
-- 检索起点 since_date: 2026-09-07T07:52:50Z
-- 检索截止 until_date: 2026-12-06T07:52:50Z
+- 本次运行时间: 2026-12-07T08:39:36Z
+- 检索起点 since_date: 2026-09-08T08:39:36Z
+- 检索截止 until_date: 2026-12-07T08:39:36Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 230
 - 最终推送数: 0
@@ -27,13 +27,13 @@
 - fetched_from_semantic_scholar_count: 0
 - candidate_total_before_filter: 230
 - time_window_strategy: fallback_backfill_days
-- since_date: 2026-09-07T07:52:50Z
-- until_date: 2026-12-06T07:52:50Z
+- since_date: 2026-09-08T08:39:36Z
+- until_date: 2026-12-07T08:39:36Z
 - fallback_backfill_days: 90
-- current_run_started_at: 2026-12-06T07:52:50Z
+- current_run_started_at: 2026-12-07T08:39:36Z
 - per_query: 8
 - candidate_pool_size: 230
-- after_hard_filter_count: 227
+- after_hard_filter_count: 228
 - after_topic_filter_count: 51
 - after_score_filter_count: 9
 - after_duplicate_filter_count: 0
@@ -41,7 +41,7 @@
 - target_records: 10
 - max_records: 12
 - matched_topics_count: 51
-- matched_topics_distribution: {'academic_publishing': 16, 'technology_frontier': 17, 'management_transfer': 20, 'digital_publishing': 1, 'publishing_management': 1, 'transferable_management_communication': 3}
+- matched_topics_distribution: {'academic_publishing': 17, 'technology_frontier': 16, 'management_transfer': 20, 'digital_publishing': 1, 'publishing_management': 1, 'transferable_management_communication': 3}
 - selected_topic_distribution: {}
 - selected_journal_distribution: {}
 - duplicate_or_already_pushed_count: 12
@@ -50,7 +50,7 @@
 - blocked_by_uncategorized_count: 179
 - blocked_by_crossref_only_count: 0
 - blocked_by_document_type_count: 0
-- blocked_by_exclusion_rules_count: 3
+- blocked_by_exclusion_rules_count: 2
 - blocked_by_future_date_count: 0
 
 ### Top Uncategorized Records
