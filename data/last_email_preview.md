@@ -1,34 +1,34 @@
-# Literature Alert - daily - 2026-12-09
+# Literature Alert - daily - 2026-12-10
 
 ## Summary
 
 - Items selected: 1
 - Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-09T11:44:33Z
-- 检索起点 since_date: 2026-09-10T11:44:33Z
-- 检索截止 until_date: 2026-12-09T11:44:33Z
+- 本次运行时间: 2026-12-10T14:37:59Z
+- 检索起点 since_date: 2026-09-11T14:37:59Z
+- 检索截止 until_date: 2026-12-10T14:37:59Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 230
 - 最终推送数: 1
-- selected_topic_distribution: {'digital_publishing': 1}
-- selected_journal_distribution: {'Management Science': 1}
+- selected_topic_distribution: {'management_transfer': 1}
+- selected_journal_distribution: {'International Marketing Review': 1}
 
-## 1. Social Media, Music Consumption, and Cross-Platform Spillover Effects
+## 1. Digital transformation and international marketing strategy: a review, synthesis and future research agenda
 
-- 标题: Social Media, Music Consumption, and Cross-Platform Spillover Effects
-- 作者: Mimansa Bairathi, Anja Lambrecht, Anita Rao
+- 标题: Digital transformation and international marketing strategy: a review, synthesis and future research agenda
+- 作者: Ji Yan, Senmao Xia, Amanda Jiang, Kun Tian, Kieran Fernandes
 - 年份: 2026
-- 期刊或来源: Management Science
-- DOI: 10.1287/mnsc.2024.07720
-- URL: https://openalex.org/W4403725375
-- 摘要: Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complementarities: users discover songs on TikTok, which then increases streams on Spotify. To support this interpretation, we show that the frequency of identification of Universal songs on Shazam, a music discovery app, declined following the withdrawal and that newer songs, which benefit more from incremental exposure, experienced a stronger decline, both consistent with TikTok serving as a promotional channel. Our results point to the role of platform complementarities in popularizing digital content and demonstrate spillover effects between platforms. This paper was accepted by J. P. Dube, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07720 .
-- 引用量: 12
+- 期刊或来源: International Marketing Review
+- DOI: 10.1108/imr-03-2025-0098
+- URL: https://openalex.org/W7222382101
+- 摘要: Purpose This study examines how digital transformation (DT) influences international marketing strategy (IMS), focusing on its role in global market reach, customer engagement, and operational efficiency. Design/methodology/approach The core systematic literature review sample comprises 63 peer-reviewed studies published between 1990 and 2024, sourced from Web of Science and EBSCOhost using rigorous inclusion criteria. A supplementary targeted search of ABS 1–2 journals was later conducted to contextualize emerging developments. The theory, constructs, contexts, and methodology (TCCM) framework was applied to synthesize prior research, identify key themes, and highlight literature gaps. Findings Four key themes emerge at the intersection of DT and IMS: (1) market dynamics and strategic orientation, (2) customer engagement and relationship management, (3) market entry and operational efficiency, and (4) institutional adaptation and macroenvironmental challenges. DT enhances resource allocation, customer engagement, market entry, and institutional navigation. However, regulatory constraints, technological disparities, and cultural differences pose significant challenges. Originality/value Beyond organizing the literature through the TCCM framework, this study makes three theoretical contributions. It specifies how the dominant theories relate: the resource-based view identifies the digital resources involved, dynamic capabilities theory explains how firms reconfigure them, and institutional theory specifies the boundary conditions under which these processes hold. It establishes institutional context as a boundary condition on resource- and capability-based explanations rather than a control variable. Finally, it identifies where existing theory reaches its limits rather than where it merely needs extending, on which basis it proposes a future research agenda. The findings offer practical insights for multinational corporations, policymakers, and digital strategists seeking to leverage digital tools for competitive advantage.
+- 引用量: 0
 - 数据来源: crossref+openalex
-- 推荐理由: priority B with score 70; matched topic digital_publishing; citation count 12
-- 与出版研究的关系: Relevant to digital publishing, integrated publishing, data publishing, reading platforms, or digital content products.
-- 阅读优先级: B (score: 70)
-- Matched topics: digital_publishing
+- 推荐理由: priority B with score 67; matched topic management_transfer; citation count 0
+- 与出版研究的关系: Provides transferable management theories or mechanisms for publishing enterprise management, platform governance, brand assets, organizational capability, or digital transformation.
+- 阅读优先级: B (score: 67)
+- Matched topics: management_transfer
 - Category: digital_publishing
 
 ## Compliance Note
