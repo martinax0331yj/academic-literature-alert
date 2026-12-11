@@ -1,34 +1,34 @@
-# Literature Alert - daily - 2026-12-10
+# Literature Alert - daily - 2026-12-11
 
 ## Summary
 
 - Items selected: 1
 - Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-10T14:37:59Z
-- 检索起点 since_date: 2026-09-11T14:37:59Z
-- 检索截止 until_date: 2026-12-10T14:37:59Z
+- 本次运行时间: 2026-12-11T15:27:20Z
+- 检索起点 since_date: 2026-09-12T15:27:20Z
+- 检索截止 until_date: 2026-12-11T15:27:20Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 230
+- 候选文献数: 225
 - 最终推送数: 1
-- selected_topic_distribution: {'management_transfer': 1}
-- selected_journal_distribution: {'International Marketing Review': 1}
+- selected_topic_distribution: {'management_transfer': 1, 'technology_frontier': 1}
+- selected_journal_distribution: {'Strategic Management Journal': 1}
 
-## 1. Digital transformation and international marketing strategy: a review, synthesis and future research agenda
+## 1. Abduction in strategic management research: A framework for disciplined inquiry in the AI era
 
-- 标题: Digital transformation and international marketing strategy: a review, synthesis and future research agenda
-- 作者: Ji Yan, Senmao Xia, Amanda Jiang, Kun Tian, Kieran Fernandes
+- 标题: Abduction in strategic management research: A framework for disciplined inquiry in the AI era
+- 作者: Vivianna Fang He, Phanish Puranam
 - 年份: 2026
-- 期刊或来源: International Marketing Review
-- DOI: 10.1108/imr-03-2025-0098
-- URL: https://openalex.org/W7222382101
-- 摘要: Purpose This study examines how digital transformation (DT) influences international marketing strategy (IMS), focusing on its role in global market reach, customer engagement, and operational efficiency. Design/methodology/approach The core systematic literature review sample comprises 63 peer-reviewed studies published between 1990 and 2024, sourced from Web of Science and EBSCOhost using rigorous inclusion criteria. A supplementary targeted search of ABS 1–2 journals was later conducted to contextualize emerging developments. The theory, constructs, contexts, and methodology (TCCM) framework was applied to synthesize prior research, identify key themes, and highlight literature gaps. Findings Four key themes emerge at the intersection of DT and IMS: (1) market dynamics and strategic orientation, (2) customer engagement and relationship management, (3) market entry and operational efficiency, and (4) institutional adaptation and macroenvironmental challenges. DT enhances resource allocation, customer engagement, market entry, and institutional navigation. However, regulatory constraints, technological disparities, and cultural differences pose significant challenges. Originality/value Beyond organizing the literature through the TCCM framework, this study makes three theoretical contributions. It specifies how the dominant theories relate: the resource-based view identifies the digital resources involved, dynamic capabilities theory explains how firms reconfigure them, and institutional theory specifies the boundary conditions under which these processes hold. It establishes institutional context as a boundary condition on resource- and capability-based explanations rather than a control variable. Finally, it identifies where existing theory reaches its limits rather than where it merely needs extending, on which basis it proposes a future research agenda. The findings offer practical insights for multinational corporations, policymakers, and digital strategists seeking to leverage digital tools for competitive advantage.
-- 引用量: 0
+- 期刊或来源: Strategic Management Journal
+- DOI: 10.1002/smj.70149
+- URL: https://openalex.org/W7154942628
+- 摘要: Research Summary Abduction is a mode of reasoning that generates or refines plausible explanations for an observed empirical pattern. It is gaining increasing attention in strategic management research, yet substantial variation remains in how it is interpreted and applied. This variation causes ambiguity, and, with artificial intelligence (AI) playing a growing role in identifying patterns and generating explanations, risks the degeneration of theorizing into overfitting and post hoc storytelling at scale. We suggest conceptual clarifications and propose a framework that guides a disciplined abductive approach. We first sharpen the distinction between the abductive approach, which combines abduction with induction (to detect patterns) and/or deduction (to derive and test the implications of explanations generated through abduction), from the more narrowly defined abduction. Further, we suggest a set of research practices for integrating AI into the abductive approach while managing associated risks. These include separating the detection of patterns from their explanation, using machine learning for robust pattern detection, and leveraging generative AI to help formulate, screen, and test possible explanations. We argue that these practices are particularly valuable in causally dense domains such as strategic management, where many different and often interacting causes may lead to the same outcome and various outcomes may arise from the same cause. Managerial Summary Managers often face unexpected outcomes: a competitor reacts unexpectedly, or a positive market signal precedes a decline in demand. Abduction—a mode of reasoning that generates or refines plausible explanations for an observed pattern—can turn surprises into real learning rather than post hoc storytelling. Our framework helps decision makers find robust patterns in data, generate competing explanations for those patterns, and use fresh evidence to distinguish among plausible explanations. This framework is especially valuable in strategic decision‐making, where outcomes often reflect many interacting causes. We further outline how to leverage AI tools: predictive AI can strengthen pattern detection, while generative AI can broaden the set of explanations and suggest testable implications. Because AI may produce persuasive but incorrect explanations, human judgment remains essential. Used carefully, an abductive approach that integrates AI tools can support sharper diagnoses, better decisions, and evidence‐based strategic adaptation.
+- 引用量: 1
 - 数据来源: crossref+openalex
-- 推荐理由: priority B with score 67; matched topic management_transfer; citation count 0
+- 推荐理由: priority B with score 65; matched topic management_transfer; citation count 1
 - 与出版研究的关系: Provides transferable management theories or mechanisms for publishing enterprise management, platform governance, brand assets, organizational capability, or digital transformation.
-- 阅读优先级: B (score: 67)
-- Matched topics: management_transfer
+- 阅读优先级: B (score: 65)
+- Matched topics: management_transfer, technology_frontier
 - Category: digital_publishing
 
 ## Compliance Note
