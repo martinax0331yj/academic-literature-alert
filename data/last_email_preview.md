@@ -1,36 +1,74 @@
-# Literature Alert - daily - 2026-12-11
+# Literature Alert - daily - 2026-12-12
 
 ## Summary
 
-- Items selected: 1
-- Data sources: crossref+openalex
+- Items selected: 0
+- Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-11T15:27:20Z
-- 检索起点 since_date: 2026-09-12T15:27:20Z
-- 检索截止 until_date: 2026-12-11T15:27:20Z
+- 本次运行时间: 2026-12-12T14:56:25Z
+- 检索起点 since_date: 2026-09-13T14:56:25Z
+- 检索截止 until_date: 2026-12-12T14:56:25Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 225
-- 最终推送数: 1
-- selected_topic_distribution: {'management_transfer': 1, 'technology_frontier': 1}
-- selected_journal_distribution: {'Strategic Management Journal': 1}
+- 最终推送数: 0
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
 
-## 1. Abduction in strategic management research: A framework for disciplined inquiry in the AI era
+## 暂无符合条件的文献
 
-- 标题: Abduction in strategic management research: A framework for disciplined inquiry in the AI era
-- 作者: Vivianna Fang He, Phanish Puranam
-- 年份: 2026
-- 期刊或来源: Strategic Management Journal
-- DOI: 10.1002/smj.70149
-- URL: https://openalex.org/W7154942628
-- 摘要: Research Summary Abduction is a mode of reasoning that generates or refines plausible explanations for an observed empirical pattern. It is gaining increasing attention in strategic management research, yet substantial variation remains in how it is interpreted and applied. This variation causes ambiguity, and, with artificial intelligence (AI) playing a growing role in identifying patterns and generating explanations, risks the degeneration of theorizing into overfitting and post hoc storytelling at scale. We suggest conceptual clarifications and propose a framework that guides a disciplined abductive approach. We first sharpen the distinction between the abductive approach, which combines abduction with induction (to detect patterns) and/or deduction (to derive and test the implications of explanations generated through abduction), from the more narrowly defined abduction. Further, we suggest a set of research practices for integrating AI into the abductive approach while managing associated risks. These include separating the detection of patterns from their explanation, using machine learning for robust pattern detection, and leveraging generative AI to help formulate, screen, and test possible explanations. We argue that these practices are particularly valuable in causally dense domains such as strategic management, where many different and often interacting causes may lead to the same outcome and various outcomes may arise from the same cause. Managerial Summary Managers often face unexpected outcomes: a competitor reacts unexpectedly, or a positive market signal precedes a decline in demand. Abduction—a mode of reasoning that generates or refines plausible explanations for an observed pattern—can turn surprises into real learning rather than post hoc storytelling. Our framework helps decision makers find robust patterns in data, generate competing explanations for those patterns, and use fresh evidence to distinguish among plausible explanations. This framework is especially valuable in strategic decision‐making, where outcomes often reflect many interacting causes. We further outline how to leverage AI tools: predictive AI can strengthen pattern detection, while generative AI can broaden the set of explanations and suggest testable implications. Because AI may produce persuasive but incorrect explanations, human judgment remains essential. Used carefully, an abductive approach that integrates AI tools can support sharper diagnoses, better decisions, and evidence‐based strategic adaptation.
-- 引用量: 1
-- 数据来源: crossref+openalex
-- 推荐理由: priority B with score 65; matched topic management_transfer; citation count 1
-- 与出版研究的关系: Provides transferable management theories or mechanisms for publishing enterprise management, platform governance, brand assets, organizational capability, or digital transformation.
-- 阅读优先级: B (score: 65)
-- Matched topics: management_transfer, technology_frontier
-- Category: digital_publishing
+暂无符合筛选条件的高质量期刊论文。
 
-## Compliance Note
+## 诊断摘要
 
-This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
+- loaded_journal_zh_count: 40
+- loaded_journal_en_count: 54
+- journal_whitelist_discovery_count: 94
+- fetched_from_openalex_journal_count: 225
+- fetched_from_semantic_scholar_count: 0
+- candidate_total_before_filter: 225
+- time_window_strategy: fallback_backfill_days
+- since_date: 2026-09-13T14:56:25Z
+- until_date: 2026-12-12T14:56:25Z
+- fallback_backfill_days: 90
+- current_run_started_at: 2026-12-12T14:56:25Z
+- per_query: 8
+- candidate_pool_size: 225
+- after_hard_filter_count: 223
+- after_topic_filter_count: 57
+- after_score_filter_count: 10
+- after_duplicate_filter_count: 0
+- final_email_record_count: 0
+- target_records: 10
+- max_records: 12
+- matched_topics_count: 57
+- matched_topics_distribution: {'academic_publishing': 16, 'technology_frontier': 20, 'management_transfer': 21, 'publishing_management': 2, 'digital_publishing': 4, 'transferable_management_communication': 4}
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
+- duplicate_or_already_pushed_count: 12
+- blocked_by_score_threshold_count: 215
+- blocked_by_missing_journal_count: 0
+- blocked_by_uncategorized_count: 168
+- blocked_by_crossref_only_count: 0
+- blocked_by_document_type_count: 0
+- blocked_by_exclusion_rules_count: 2
+- blocked_by_future_date_count: 0
+
+### Top Uncategorized Records
+
+title | journal | source_api
+--- | --- | ---
+Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+Seeking Publication: Aspirational Labor and the Fiction Submission Process | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+
+### Top Filtered Records
+
+title | journal | source_api | matched_topics | score | block_reason
+--- | --- | --- | --- | --- | ---
+Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
+Global AI Impact in the Era of Intelligent Paradigm: A Perspective from Research Papers | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 39 | uncategorized
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 33 | uncategorized
+“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 47 | uncategorized
