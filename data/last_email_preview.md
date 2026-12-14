@@ -1,36 +1,74 @@
-# Literature Alert - daily - 2026-12-13
+# Literature Alert - daily - 2026-12-14
 
 ## Summary
 
-- Items selected: 1
-- Data sources: crossref+openalex+semantic_scholar
+- Items selected: 0
+- Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-13T13:38:47Z
-- 检索起点 since_date: 2026-09-14T13:38:47Z
-- 检索截止 until_date: 2026-12-13T13:38:47Z
+- 本次运行时间: 2026-12-14T14:35:12Z
+- 检索起点 since_date: 2026-09-15T14:35:12Z
+- 检索截止 until_date: 2026-12-14T14:35:12Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 210
-- 最终推送数: 1
-- selected_topic_distribution: {'publishing_management': 1, 'digital_publishing': 1, 'transferable_management_communication': 1, 'management_transfer': 1}
-- selected_journal_distribution: {'New Media & Society': 1}
+- 候选文献数: 205
+- 最终推送数: 0
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
 
-## 1. Metaphors of integrity work at Meta
+## 暂无符合条件的文献
 
-- 标题: Metaphors of integrity work at Meta
-- 作者: Matías Valderrama
-- 年份: 2026
-- 期刊或来源: New Media & Society
-- DOI: 10.1177/14614448261510603
-- URL: https://openalex.org/W7248769343
-- 摘要: This article examines how platform governance is conceptualised and justified within Meta through the metaphors used by employees dedicated to what the company terms ‘integrity’ or the practices aimed at mitigating platform harms. Drawing primarily on the leaked internal documents from the Facebook Files/Papers and interviews with former employees, the analysis identifies three recurring metaphors – urban planners, firefighters and doctors – that frame how harms are understood and addressed. These metaphors function as epistemic and moral devices: they translate complex sociotechnical problems into actionable forms, legitimise intervention through design and metrics and position integrity workers as experts responsible for maintaining ‘safe’ and ‘healthy’ online environments. Together, they underpin a technocratic and paternalistic style of platform governance oriented toward prevention, crisis response and public health management rather than democratic deliberation. The article concludes that these metaphors make social engineering interventions intelligible and justifiable to tech workers; however, in doing so, they obscure the politics of platform governance.
-- 引用量: 0
-- 数据来源: crossref+openalex+semantic_scholar
-- 推荐理由: priority B with score 62; matched topic publishing_management; citation count 0
-- 与出版研究的关系: Relevant to publishing enterprise management, brand operation, copyright operation, platform governance, or knowledge services.
-- 阅读优先级: B (score: 62)
-- Matched topics: publishing_management, digital_publishing, transferable_management_communication, management_transfer
-- Category: digital_publishing
+暂无符合筛选条件的高质量期刊论文。
 
-## Compliance Note
+## 诊断摘要
 
-This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
+- loaded_journal_zh_count: 40
+- loaded_journal_en_count: 54
+- journal_whitelist_discovery_count: 94
+- fetched_from_openalex_journal_count: 205
+- fetched_from_semantic_scholar_count: 0
+- candidate_total_before_filter: 205
+- time_window_strategy: fallback_backfill_days
+- since_date: 2026-09-15T14:35:12Z
+- until_date: 2026-12-14T14:35:12Z
+- fallback_backfill_days: 90
+- current_run_started_at: 2026-12-14T14:35:12Z
+- per_query: 8
+- candidate_pool_size: 205
+- after_hard_filter_count: 203
+- after_topic_filter_count: 55
+- after_score_filter_count: 9
+- after_duplicate_filter_count: 0
+- final_email_record_count: 0
+- target_records: 10
+- max_records: 12
+- matched_topics_count: 55
+- matched_topics_distribution: {'academic_publishing': 15, 'technology_frontier': 20, 'management_transfer': 20, 'publishing_management': 2, 'digital_publishing': 4, 'transferable_management_communication': 4}
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
+- duplicate_or_already_pushed_count: 12
+- blocked_by_score_threshold_count: 196
+- blocked_by_missing_journal_count: 0
+- blocked_by_uncategorized_count: 150
+- blocked_by_crossref_only_count: 0
+- blocked_by_document_type_count: 0
+- blocked_by_exclusion_rules_count: 2
+- blocked_by_future_date_count: 0
+
+### Top Uncategorized Records
+
+title | journal | source_api
+--- | --- | ---
+Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | openalex
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+Seeking Publication: Aspirational Labor and the Fiction Submission Process | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+
+### Top Filtered Records
+
+title | journal | source_api | matched_topics | score | block_reason
+--- | --- | --- | --- | --- | ---
+Can AI Express Sentiment Like Humans in Research Abstracts? Implications for Academic Publishing | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
+Global AI Impact in the Era of Intelligent Paradigm: A Perspective from Research Papers | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | openalex | missing | 39 | uncategorized
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 33 | uncategorized
+“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 47 | uncategorized
