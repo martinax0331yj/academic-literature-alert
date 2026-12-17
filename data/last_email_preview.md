@@ -1,13 +1,13 @@
-# Literature Alert - daily - 2026-12-16
+# Literature Alert - daily - 2026-12-17
 
 ## Summary
 
 - Items selected: 0
 - Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-16T11:49:16Z
-- 检索起点 since_date: 2026-09-17T11:49:16Z
-- 检索截止 until_date: 2026-12-16T11:49:16Z
+- 本次运行时间: 2026-12-17T06:13:45Z
+- 检索起点 since_date: 2026-09-18T06:13:45Z
+- 检索截止 until_date: 2026-12-17T06:13:45Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 4
 - 最终推送数: 0
@@ -27,10 +27,10 @@
 - fetched_from_semantic_scholar_count: 0
 - candidate_total_before_filter: 4
 - time_window_strategy: fallback_backfill_days
-- since_date: 2026-09-17T11:49:16Z
-- until_date: 2026-12-16T11:49:16Z
+- since_date: 2026-09-18T06:13:45Z
+- until_date: 2026-12-17T06:13:45Z
 - fallback_backfill_days: 90
-- current_run_started_at: 2026-12-16T11:49:16Z
+- current_run_started_at: 2026-12-17T06:13:45Z
 - per_query: 8
 - candidate_pool_size: 150
 - after_hard_filter_count: 4
