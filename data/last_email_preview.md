@@ -1,15 +1,15 @@
-# Literature Alert - daily - 2026-12-22
+# Literature Alert - daily - 2026-12-23
 
 ## Summary
 
 - Items selected: 0
 - Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-22T06:52:22Z
-- 检索起点 since_date: 2026-09-23T06:52:22Z
-- 检索截止 until_date: 2026-12-22T06:52:22Z
+- 本次运行时间: 2026-12-23T06:18:57Z
+- 检索起点 since_date: 2026-09-24T06:18:57Z
+- 检索截止 until_date: 2026-12-23T06:18:57Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 210
+- 候选文献数: 215
 - 最终推送数: 0
 - selected_topic_distribution: {}
 - selected_journal_distribution: {}
@@ -23,31 +23,31 @@
 - loaded_journal_zh_count: 40
 - loaded_journal_en_count: 54
 - journal_whitelist_discovery_count: 94
-- fetched_from_openalex_journal_count: 210
+- fetched_from_openalex_journal_count: 215
 - fetched_from_semantic_scholar_count: 0
-- candidate_total_before_filter: 210
+- candidate_total_before_filter: 215
 - time_window_strategy: fallback_backfill_days
-- since_date: 2026-09-23T06:52:22Z
-- until_date: 2026-12-22T06:52:22Z
+- since_date: 2026-09-24T06:18:57Z
+- until_date: 2026-12-23T06:18:57Z
 - fallback_backfill_days: 90
-- current_run_started_at: 2026-12-22T06:52:22Z
+- current_run_started_at: 2026-12-23T06:18:57Z
 - per_query: 8
-- candidate_pool_size: 210
-- after_hard_filter_count: 207
-- after_topic_filter_count: 45
-- after_score_filter_count: 8
+- candidate_pool_size: 215
+- after_hard_filter_count: 212
+- after_topic_filter_count: 51
+- after_score_filter_count: 7
 - after_duplicate_filter_count: 0
 - final_email_record_count: 0
 - target_records: 10
 - max_records: 12
-- matched_topics_count: 45
-- matched_topics_distribution: {'academic_publishing': 14, 'technology_frontier': 14, 'management_transfer': 21, 'transferable_management_communication': 4, 'digital_publishing': 2, 'publishing_management': 1}
+- matched_topics_count: 51
+- matched_topics_distribution: {'academic_publishing': 14, 'technology_frontier': 17, 'management_transfer': 23, 'transferable_management_communication': 5, 'digital_publishing': 3, 'publishing_management': 2}
 - selected_topic_distribution: {}
 - selected_journal_distribution: {}
 - duplicate_or_already_pushed_count: 12
-- blocked_by_score_threshold_count: 202
+- blocked_by_score_threshold_count: 208
 - blocked_by_missing_journal_count: 0
-- blocked_by_uncategorized_count: 165
+- blocked_by_uncategorized_count: 164
 - blocked_by_crossref_only_count: 0
 - blocked_by_document_type_count: 0
 - blocked_by_exclusion_rules_count: 3
