@@ -1,74 +1,36 @@
-# Literature Alert - daily - 2026-12-23
+# Literature Alert - daily - 2026-12-24
 
 ## Summary
 
-- Items selected: 0
-- Data sources: missing
+- Items selected: 1
+- Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-23T06:18:57Z
-- 检索起点 since_date: 2026-09-24T06:18:57Z
-- 检索截止 until_date: 2026-12-23T06:18:57Z
+- 本次运行时间: 2026-12-24T06:27:14Z
+- 检索起点 since_date: 2026-09-25T06:27:14Z
+- 检索截止 until_date: 2026-12-24T06:27:14Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 215
-- 最终推送数: 0
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
+- 候选文献数: 210
+- 最终推送数: 1
+- selected_topic_distribution: {'technology_frontier': 1}
+- selected_journal_distribution: {'Aslib Journal of Information Management': 1}
 
-## 暂无符合条件的文献
+## 1. What drives enterprise utilization of open government data? A mixed-methods study from China
 
-暂无符合筛选条件的高质量期刊论文。
+- 标题: What drives enterprise utilization of open government data? A mixed-methods study from China
+- 作者: Lijun Wen, Ruhua Huang, Wenhong Zhou, 子清 邱, P. G. Huang
+- 年份: 2026
+- 期刊或来源: Aslib Journal of Information Management
+- DOI: 10.1108/ajim-03-2026-0341
+- URL: https://openalex.org/W7253993940
+- 摘要: Purpose This study examines the determinants of enterprise utilization of open government data (OGD) and clarifies how these determinants are hierarchically structured in the Chinese context. Design/methodology/approach A mixed-methods design was adopted. Grounded theory was first used to analyze semi-structured interviews with 36 participants from nine Chinese enterprises and to identify the factors influencing enterprise OGD utilization. Interpretive structural modeling (ISM) and cross-impact matrix multiplication applied to classification (MICMAC) analysis were then applied, based on the structural judgments of a separate panel of 15 experts, to model the interrelationships among these factors and classify them according to their driving and dependence power. Findings A total of 19 factors were identified and organized into a 10-level hierarchy. Cost-benefit tradeoff, ease of data acquisition and perceived data value emerged as surface-level factors that directly shape enterprise utilization decisions. Government data utilization policy framework, risk-tolerance policies and government willingness to open data were identified as deep-level drivers with strong driving power, while government data governance capability played a bridging role between deep-level and surface-level utilization outcomes. Originality/value This study (1) moves beyond isolated determinants by constructing a ten-level hierarchical model that reveals how deep-level factors cascade through intermediate mechanisms to shape surface-level utilization outcomes; (2) classifies the 19 factors into 4 quadrants based on driving and dependence powers, clarifying their distinct systemic roles; (3) demonstrates the value of integrating grounded theory with ISM-MICMAC as a replicable mixed-methods approach for OGD research.
+- 引用量: 0
+- 数据来源: crossref+openalex
+- 推荐理由: priority B with score 62; matched topic technology_frontier; citation count 0
+- 与出版研究的关系: Relevant to AI, data governance, recommendation systems, knowledge graphs, or technology-enabled publishing workflows.
+- 阅读优先级: B (score: 62)
+- Matched topics: technology_frontier
+- Category: academic_publishing
 
-## 诊断摘要
+## Compliance Note
 
-- loaded_journal_zh_count: 40
-- loaded_journal_en_count: 54
-- journal_whitelist_discovery_count: 94
-- fetched_from_openalex_journal_count: 215
-- fetched_from_semantic_scholar_count: 0
-- candidate_total_before_filter: 215
-- time_window_strategy: fallback_backfill_days
-- since_date: 2026-09-24T06:18:57Z
-- until_date: 2026-12-23T06:18:57Z
-- fallback_backfill_days: 90
-- current_run_started_at: 2026-12-23T06:18:57Z
-- per_query: 8
-- candidate_pool_size: 215
-- after_hard_filter_count: 212
-- after_topic_filter_count: 51
-- after_score_filter_count: 7
-- after_duplicate_filter_count: 0
-- final_email_record_count: 0
-- target_records: 10
-- max_records: 12
-- matched_topics_count: 51
-- matched_topics_distribution: {'academic_publishing': 14, 'technology_frontier': 17, 'management_transfer': 23, 'transferable_management_communication': 5, 'digital_publishing': 3, 'publishing_management': 2}
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
-- duplicate_or_already_pushed_count: 12
-- blocked_by_score_threshold_count: 208
-- blocked_by_missing_journal_count: 0
-- blocked_by_uncategorized_count: 164
-- blocked_by_crossref_only_count: 0
-- blocked_by_document_type_count: 0
-- blocked_by_exclusion_rules_count: 3
-- blocked_by_future_date_count: 0
-
-### Top Uncategorized Records
-
-title | journal | source_api
---- | --- | ---
-“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Seeking Publication: Aspirational Labor and the Fiction Submission Process | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Title Pending 11180 | Journal of Electronic Publishing | crossref+openalex+semantic_scholar
-
-### Top Filtered Records
-
-title | journal | source_api | matched_topics | score | block_reason
---- | --- | --- | --- | --- | ---
-Geographical Bias in Scholarly Peer Review: Human Judgement, Institutional Signalling and the Case for Fully Anonymous and Automated Evaluation Systems | Learned Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
-Trying to Clear Up the Fog of Copyright Protection for Works of Applied Art | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 47 | blocked by score threshold
-“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 39 | uncategorized
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 33 | uncategorized
-“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 47 | uncategorized
+This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
