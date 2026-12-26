@@ -1,53 +1,74 @@
-# Literature Alert - daily - 2026-12-25
+# Literature Alert - daily - 2026-12-26
 
 ## Summary
 
-- Items selected: 2
-- Data sources: crossref+openalex, crossref+openalex+semantic_scholar
+- Items selected: 0
+- Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-25T06:35:16Z
-- 检索起点 since_date: 2026-09-26T06:35:16Z
-- 检索截止 until_date: 2026-12-25T06:35:16Z
+- 本次运行时间: 2026-12-26T06:19:21Z
+- 检索起点 since_date: 2026-09-27T06:19:21Z
+- 检索截止 until_date: 2026-12-26T06:19:21Z
 - 时间窗口策略: fallback_backfill_days
-- 候选文献数: 175
-- 最终推送数: 2
-- selected_topic_distribution: {'academic_publishing': 2}
-- selected_journal_distribution: {'Learned Publishing': 1, 'Quantitative Science Studies': 1}
+- 候选文献数: 215
+- 最终推送数: 0
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
 
-## 1. Platform Peers: The Little‐Known Market for Peer Reviews
+## 暂无符合条件的文献
 
-- 标题: Platform Peers: The Little‐Known Market for Peer Reviews
-- 作者: Amna Pottarath, Willem Halffman, Serge P. J. M. Horbach
-- 年份: 2026
-- 期刊或来源: Learned Publishing
-- DOI: 10.1002/leap.2122
-- URL: https://openalex.org/W7211924551
-- 摘要: Paid peer review has long been proposed as a solution to reviewer fatigue, but seemed to remain little implemented in practice. In this article, we examine the not‐so‐visible market for paid peer review through website analysis and qualitative interviews, demonstrating the practice is commonplace in some parts of the industry. The ethos of community service is fading, as peer review in this context is increasingly becoming an immediate, time‐bound transaction, often completed within 2–3 days. We therefore focus on issues of opacity, exploring who pays whom, as well as the motivations and perspectives of reviewers who receive payment.
-- 引用量: 1
-- 数据来源: crossref+openalex+semantic_scholar
-- 推荐理由: priority B with score 61; matched topic academic_publishing; citation count 1
-- 与出版研究的关系: Relevant to scholarly publishing, journal governance, peer review, open access, or research integrity.
-- 阅读优先级: B (score: 61)
-- Matched topics: academic_publishing
-- Category: academic_publishing
+暂无符合筛选条件的高质量期刊论文。
 
-## 2. Preprints without curation are increasingly cited by journals
+## 诊断摘要
 
-- 标题: Preprints without curation are increasingly cited by journals
-- 作者: Chiaki Miura, Ichiro Sakata
-- 年份: 2026
-- 期刊或来源: Quantitative Science Studies
-- DOI: 10.1162/qss.a.527
-- URL: https://openalex.org/W7171628795
-- 摘要: The recent strain on peer review systems necessitates publicizing knowledge before formal review. Citing a preprint was traditionally permitted only if marked as provisional and under review; now, preprints remaining only on servers (non-curated preprints) are cited without such indication. Linking six major preprint servers to the world’s largest bibliographic reference database and restricting to top-journal citations, we compare citation rates with a null model of authors indifferent between preprints and vetted articles. Preprints are cited 5–10 times less often than their share of the literature predicts, yet journal articles are increasingly likely to cite preprints, a rise robust since 2013 and exceeding what exponential submission growth alone would produce. Confounding factors (faster publishing cycles, a few highly cited preprints) cannot explain this shift. Unexpectedly, the COVID-19 pandemic did not amplify this growth but coincided with a deceleration in citation rates. These findings indicate a structural shift in citing behavior: Preprints are increasingly perceived as credible regardless of later publication status, motivating attention to how citation conventions and journal policies should accommodate their expanding role. Our evidence comes from biology, where preprint adoption has expanded rapidly beyond arXiv’s strongholds of physics and mathematics; generalizability to other disciplines remains open.
-- 引用量: 1
-- 数据来源: crossref+openalex
-- 推荐理由: priority B with score 61; matched topic academic_publishing; citation count 1
-- 与出版研究的关系: Relevant to scholarly publishing, journal governance, peer review, open access, or research integrity.
-- 阅读优先级: B (score: 61)
-- Matched topics: academic_publishing
-- Category: academic_publishing
+- loaded_journal_zh_count: 40
+- loaded_journal_en_count: 54
+- journal_whitelist_discovery_count: 94
+- fetched_from_openalex_journal_count: 215
+- fetched_from_semantic_scholar_count: 0
+- candidate_total_before_filter: 215
+- time_window_strategy: fallback_backfill_days
+- since_date: 2026-09-27T06:19:21Z
+- until_date: 2026-12-26T06:19:21Z
+- fallback_backfill_days: 90
+- current_run_started_at: 2026-12-26T06:19:21Z
+- per_query: 8
+- candidate_pool_size: 215
+- after_hard_filter_count: 212
+- after_topic_filter_count: 50
+- after_score_filter_count: 7
+- after_duplicate_filter_count: 0
+- final_email_record_count: 0
+- target_records: 10
+- max_records: 12
+- matched_topics_count: 50
+- matched_topics_distribution: {'academic_publishing': 15, 'technology_frontier': 14, 'transferable_management_communication': 5, 'management_transfer': 23, 'digital_publishing': 3, 'publishing_management': 2}
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
+- duplicate_or_already_pushed_count: 12
+- blocked_by_score_threshold_count: 208
+- blocked_by_missing_journal_count: 0
+- blocked_by_uncategorized_count: 165
+- blocked_by_crossref_only_count: 0
+- blocked_by_document_type_count: 0
+- blocked_by_exclusion_rules_count: 3
+- blocked_by_future_date_count: 0
 
-## Compliance Note
+### Top Uncategorized Records
 
-This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
+title | journal | source_api
+--- | --- | ---
+Caught in the Metrics Game: How and for Whom Institutional Metric Emphasis Drive Publishing Involutional Behaviour Among Academics | Learned Publishing | crossref+openalex+semantic_scholar
+Mining Tortured Abbreviations: A Straightforward Way to Detect Problematic Publications | Learned Publishing | crossref+openalex+semantic_scholar
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+
+### Top Filtered Records
+
+title | journal | source_api | matched_topics | score | block_reason
+--- | --- | --- | --- | --- | ---
+Caught in the Metrics Game: How and for Whom Institutional Metric Emphasis Drive Publishing Involutional Behaviour Among Academics | Learned Publishing | crossref+openalex+semantic_scholar | missing | 47 | uncategorized
+Mining Tortured Abbreviations: A Straightforward Way to Detect Problematic Publications | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
+Geographical Bias in Scholarly Peer Review: Human Judgement, Institutional Signalling and the Case for Fully Anonymous and Automated Evaluation Systems | Learned Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
+Trying to Clear Up the Fog of Copyright Protection for Works of Applied Art | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 47 | blocked by score threshold
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 39 | uncategorized
