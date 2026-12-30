@@ -1,74 +1,36 @@
-# Literature Alert - daily - 2026-12-29
+# Literature Alert - daily - 2026-12-30
 
 ## Summary
 
-- Items selected: 0
-- Data sources: missing
+- Items selected: 1
+- Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-29T07:28:14Z
-- 检索起点 since_date: 2026-09-30T07:28:14Z
-- 检索截止 until_date: 2026-12-29T07:28:14Z
+- 本次运行时间: 2026-12-30T06:54:27Z
+- 检索起点 since_date: 2026-10-01T06:54:27Z
+- 检索截止 until_date: 2026-12-30T06:54:27Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 215
-- 最终推送数: 0
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
+- 最终推送数: 1
+- selected_topic_distribution: {'academic_publishing': 1}
+- selected_journal_distribution: {'Learned Publishing': 1}
 
-## 暂无符合条件的文献
+## 1. The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers
 
-暂无符合筛选条件的高质量期刊论文。
+- 标题: The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers
+- 作者: Yue Ma, Kaiyue Deng
+- 年份: 2026
+- 期刊或来源: Learned Publishing
+- DOI: 10.1002/leap.2137
+- URL: https://openalex.org/W7254921195
+- 摘要: Generative Artificial Intelligence is being developed to support scholarly publishing and communication. This analysis discusses the impact of GenAI on academic publishers by reviewing GenAI strategies and operations of eight international academic publishers: Elsevier, Springer Nature, Wiley, Taylor & Francis, Oxford University Press, Cambridge University Press, the American Chemical Society and IEEE. So far, GenAI has been used mainly for publishing workflows and research services including writing support and language editing, literature search and research intelligence, experimental design and data analysis. These tools and related services may not only change publishing workflows but also transform scholarly communication. Conversational agents may evolve into the next generation of scholarly content distribution channels. By analysing the potential impacts of GenAI on scholarly publishing and communication, we offer recommendations on how academic publishers should adapt to the changes brought about by GenAI.
+- 引用量: 0
+- 数据来源: crossref+openalex
+- 推荐理由: priority B with score 67; matched topic academic_publishing; citation count 0
+- 与出版研究的关系: Relevant to scholarly publishing, journal governance, peer review, open access, or research integrity.
+- 阅读优先级: B (score: 67)
+- Matched topics: academic_publishing
+- Category: academic_publishing
 
-## 诊断摘要
+## Compliance Note
 
-- loaded_journal_zh_count: 40
-- loaded_journal_en_count: 54
-- journal_whitelist_discovery_count: 94
-- fetched_from_openalex_journal_count: 215
-- fetched_from_semantic_scholar_count: 0
-- candidate_total_before_filter: 215
-- time_window_strategy: fallback_backfill_days
-- since_date: 2026-09-30T07:28:14Z
-- until_date: 2026-12-29T07:28:14Z
-- fallback_backfill_days: 90
-- current_run_started_at: 2026-12-29T07:28:14Z
-- per_query: 8
-- candidate_pool_size: 215
-- after_hard_filter_count: 212
-- after_topic_filter_count: 49
-- after_score_filter_count: 7
-- after_duplicate_filter_count: 0
-- final_email_record_count: 0
-- target_records: 10
-- max_records: 12
-- matched_topics_count: 49
-- matched_topics_distribution: {'academic_publishing': 16, 'technology_frontier': 14, 'management_transfer': 22, 'transferable_management_communication': 5, 'digital_publishing': 3, 'publishing_management': 2}
-- selected_topic_distribution: {}
-- selected_journal_distribution: {}
-- duplicate_or_already_pushed_count: 12
-- blocked_by_score_threshold_count: 208
-- blocked_by_missing_journal_count: 0
-- blocked_by_uncategorized_count: 166
-- blocked_by_crossref_only_count: 0
-- blocked_by_document_type_count: 0
-- blocked_by_exclusion_rules_count: 3
-- blocked_by_future_date_count: 0
-
-### Top Uncategorized Records
-
-title | journal | source_api
---- | --- | ---
-Caught in the Metrics Game: How and for Whom Institutional Metric Emphasis Drive Publishing Involutional Behaviour Among Academics | Learned Publishing | crossref+openalex+semantic_scholar
-Mining Tortured Abbreviations: A Straightforward Way to Detect Problematic Publications | Learned Publishing | crossref+openalex+semantic_scholar
-“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
-
-### Top Filtered Records
-
-title | journal | source_api | matched_topics | score | block_reason
---- | --- | --- | --- | --- | ---
-Caught in the Metrics Game: How and for Whom Institutional Metric Emphasis Drive Publishing Involutional Behaviour Among Academics | Learned Publishing | crossref+openalex+semantic_scholar | missing | 47 | uncategorized
-Mining Tortured Abbreviations: A Straightforward Way to Detect Problematic Publications | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
-Geographical Bias in Scholarly Peer Review: Human Judgement, Institutional Signalling and the Case for Fully Anonymous and Automated Evaluation Systems | Learned Publishing | crossref+openalex+semantic_scholar | academic_publishing | 51 | blocked by score threshold
-Trying to Clear Up the Fog of Copyright Protection for Works of Applied Art | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 47 | blocked by score threshold
-“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 39 | uncategorized
+This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
