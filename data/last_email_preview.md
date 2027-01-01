@@ -1,35 +1,35 @@
-# Literature Alert - daily - 2026-12-31
+# Literature Alert - daily - 2027-01-01
 
 ## Summary
 
 - Items selected: 1
 - Data sources: crossref+openalex
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2026-12-31T06:57:07Z
-- 检索起点 since_date: 2026-10-02T06:57:07Z
-- 检索截止 until_date: 2026-12-31T06:57:07Z
+- 本次运行时间: 2027-01-01T07:20:28Z
+- 检索起点 since_date: 2026-10-03T07:20:28Z
+- 检索截止 until_date: 2027-01-01T07:20:28Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 205
 - 最终推送数: 1
 - selected_topic_distribution: {'management_transfer': 1}
-- selected_journal_distribution: {'Management Science': 1}
+- selected_journal_distribution: {'Journal of Documentation': 1}
 
-## 1. Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny
+## 1. Advancing open research information: exploring the persistence of proprietary bibliographic databases
 
-- 标题: Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny
-- 作者: Shirley Tang
+- 标题: Advancing open research information: exploring the persistence of proprietary bibliographic databases
+- 作者: Tanya Lee, Kathleen M Gregory, Alexander D. Rushforth
 - 年份: 2026
-- 期刊或来源: Management Science
-- DOI: 10.1287/mnsc.2024.06060
-- URL: https://openalex.org/W4396851602
-- 摘要: Disclosure of granular, process-level information is increasingly used to govern risky technologies, yet it introduces a strategic tension: the same transparency that allows stakeholders to monitor harm also exposes proprietary know-how to rivals. This paper explores the accountability–appropriability trade-off in U.S. hydraulic fracturing, in which regulators require well operators to disclose well-level chemical use but permit trade secret redactions. Linking ingredient-level disclosures for wells completed between 2011 and 2019 to data on drilling permits, productivity, and chemical toxicity, I exploit state–year variation in public scrutiny to compare wells drilled in the same shale formations and time periods but exposed to different scrutiny environments. Heightened scrutiny is associated with lower use of toxic chemicals, and conservative bounds analyses indicate that this pattern is not explained solely by relabeling toxic ingredients as secrets. The transparency response, however, depends on appropriability conditions. Scrutiny is associated with fewer redactions only when disclosure presents lower imitation risks: in more concentrated local markets or when operators possess localized complementary assets that protect innovation rents without reliance on secrecy. By developing the concept of accountable secrecy, this paper bridges stakeholder governance, innovation strategy, and the resource-based view and identifies a critical boundary of stakeholder governance: whereas external pressure can force the internalization of social costs, transparency over process knowledge remains bounded by the need to protect competitive advantage. For policy, the implication is that effective disclosure regimes must make hazard-relevant conduct auditable and simultaneously maintain incentives to invest in process innovation. This paper was accepted by Anita McGahan, business strategy. Funding: This work is supported by Strategy Research Foundation (SRF) Dissertation Grant. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06060 .
-- 引用量: 2
+- 期刊或来源: Journal of Documentation
+- DOI: 10.1108/jd-08-2026-0584
+- URL: https://openalex.org/W7203829827
+- 摘要: Purpose “Research information”, which informs how research is searched, conducted, monitored and evaluated, is usually made available in proprietary databases in ways which often restrict its use. Recently, there has been a movement towards opening research information through the creation of systems such as OpenAlex, but their adoption remains inconsistent. In this study, we explore challenges which university stakeholders face in switching from proprietary to open databases for research information. Design/methodology/approach We conducted 19 semi-structured interviews with university stakeholders in the Netherlands, a particularly proactive environment in the Open Research Information movement. Data were analyzed using reflexive thematic analysis and informed by literature in platform capitalism and infrastructure studies. Findings By combining platform capitalism and infrastructure studies, the analysis shows that even in seemingly progressive environments, systemic change remains challenging. Longstanding routines, technical dependencies, embedded practices and platform business models present challenges for universities to disengage from proprietary databases and their complementary services. Concerns about the viability and further development of open databases became apparent in the context of collective action dilemmas perceived by interviewees. Originality/value Our findings highlight the challenges faced in an under-researched area of open science: the adoption of open research information. Our study is relevant to open science advocates and to institutions struggling with similar challenges. Our analysis makes a conceptual contribution by showing the complex interplay between localized embeddedness of infrastructures and the broader business strategies digital platforms use to retain users.
+- 引用量: 0
 - 数据来源: crossref+openalex
-- 推荐理由: priority B with score 68; matched topic management_transfer; citation count 2
+- 推荐理由: priority B with score 62; matched topic management_transfer; citation count 0
 - 与出版研究的关系: Provides transferable management theories or mechanisms for publishing enterprise management, platform governance, brand assets, organizational capability, or digital transformation.
-- 阅读优先级: B (score: 68)
+- 阅读优先级: B (score: 62)
 - Matched topics: management_transfer
-- Category: digital_publishing
+- Category: academic_publishing
 
 ## Compliance Note
 
