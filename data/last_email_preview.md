@@ -1,36 +1,74 @@
-# Literature Alert - daily - 2027-01-01
+# Literature Alert - daily - 2027-01-02
 
 ## Summary
 
-- Items selected: 1
-- Data sources: crossref+openalex
+- Items selected: 0
+- Data sources: missing
 - Note: metadata-only alert. No full-text PDF is downloaded or attached.
-- 本次运行时间: 2027-01-01T07:20:28Z
-- 检索起点 since_date: 2026-10-03T07:20:28Z
-- 检索截止 until_date: 2027-01-01T07:20:28Z
+- 本次运行时间: 2027-01-02T06:51:09Z
+- 检索起点 since_date: 2026-10-04T06:51:09Z
+- 检索截止 until_date: 2027-01-02T06:51:09Z
 - 时间窗口策略: fallback_backfill_days
 - 候选文献数: 205
-- 最终推送数: 1
-- selected_topic_distribution: {'management_transfer': 1}
-- selected_journal_distribution: {'Journal of Documentation': 1}
+- 最终推送数: 0
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
 
-## 1. Advancing open research information: exploring the persistence of proprietary bibliographic databases
+## 暂无符合条件的文献
 
-- 标题: Advancing open research information: exploring the persistence of proprietary bibliographic databases
-- 作者: Tanya Lee, Kathleen M Gregory, Alexander D. Rushforth
-- 年份: 2026
-- 期刊或来源: Journal of Documentation
-- DOI: 10.1108/jd-08-2026-0584
-- URL: https://openalex.org/W7203829827
-- 摘要: Purpose “Research information”, which informs how research is searched, conducted, monitored and evaluated, is usually made available in proprietary databases in ways which often restrict its use. Recently, there has been a movement towards opening research information through the creation of systems such as OpenAlex, but their adoption remains inconsistent. In this study, we explore challenges which university stakeholders face in switching from proprietary to open databases for research information. Design/methodology/approach We conducted 19 semi-structured interviews with university stakeholders in the Netherlands, a particularly proactive environment in the Open Research Information movement. Data were analyzed using reflexive thematic analysis and informed by literature in platform capitalism and infrastructure studies. Findings By combining platform capitalism and infrastructure studies, the analysis shows that even in seemingly progressive environments, systemic change remains challenging. Longstanding routines, technical dependencies, embedded practices and platform business models present challenges for universities to disengage from proprietary databases and their complementary services. Concerns about the viability and further development of open databases became apparent in the context of collective action dilemmas perceived by interviewees. Originality/value Our findings highlight the challenges faced in an under-researched area of open science: the adoption of open research information. Our study is relevant to open science advocates and to institutions struggling with similar challenges. Our analysis makes a conceptual contribution by showing the complex interplay between localized embeddedness of infrastructures and the broader business strategies digital platforms use to retain users.
-- 引用量: 0
-- 数据来源: crossref+openalex
-- 推荐理由: priority B with score 62; matched topic management_transfer; citation count 0
-- 与出版研究的关系: Provides transferable management theories or mechanisms for publishing enterprise management, platform governance, brand assets, organizational capability, or digital transformation.
-- 阅读优先级: B (score: 62)
-- Matched topics: management_transfer
-- Category: academic_publishing
+暂无符合筛选条件的高质量期刊论文。
 
-## Compliance Note
+## 诊断摘要
 
-This email contains metadata and short summaries only. Missing metadata is marked as 未获取 and not fabricated.
+- loaded_journal_zh_count: 40
+- loaded_journal_en_count: 54
+- journal_whitelist_discovery_count: 94
+- fetched_from_openalex_journal_count: 205
+- fetched_from_semantic_scholar_count: 0
+- candidate_total_before_filter: 205
+- time_window_strategy: fallback_backfill_days
+- since_date: 2026-10-04T06:51:09Z
+- until_date: 2027-01-02T06:51:09Z
+- fallback_backfill_days: 90
+- current_run_started_at: 2027-01-02T06:51:09Z
+- per_query: 8
+- candidate_pool_size: 205
+- after_hard_filter_count: 202
+- after_topic_filter_count: 49
+- after_score_filter_count: 8
+- after_duplicate_filter_count: 0
+- final_email_record_count: 0
+- target_records: 10
+- max_records: 12
+- matched_topics_count: 49
+- matched_topics_distribution: {'academic_publishing': 16, 'technology_frontier': 16, 'management_transfer': 20, 'transferable_management_communication': 2, 'digital_publishing': 3, 'publishing_management': 1}
+- selected_topic_distribution: {}
+- selected_journal_distribution: {}
+- duplicate_or_already_pushed_count: 12
+- blocked_by_score_threshold_count: 197
+- blocked_by_missing_journal_count: 0
+- blocked_by_uncategorized_count: 156
+- blocked_by_crossref_only_count: 0
+- blocked_by_document_type_count: 0
+- blocked_by_exclusion_rules_count: 3
+- blocked_by_future_date_count: 0
+
+### Top Uncategorized Records
+
+title | journal | source_api
+--- | --- | ---
+Caught in the Metrics Game: How and for Whom Institutional Metric Emphasis Drive Publishing Involutional Behaviour Among Academics | Learned Publishing | crossref+openalex+semantic_scholar
+Mining Tortured Abbreviations: A Straightforward Way to Detect Problematic Publications | Learned Publishing | crossref+openalex+semantic_scholar
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+“Braille Is the Script of My Life”: Braille Publishing and Braille Readers’ Access to Books in Australia | Publishing Research Quarterly | crossref+openalex+semantic_scholar
+
+### Top Filtered Records
+
+title | journal | source_api | matched_topics | score | block_reason
+--- | --- | --- | --- | --- | ---
+Caught in the Metrics Game: How and for Whom Institutional Metric Emphasis Drive Publishing Involutional Behaviour Among Academics | Learned Publishing | crossref+openalex+semantic_scholar | missing | 47 | uncategorized
+Mining Tortured Abbreviations: A Straightforward Way to Detect Problematic Publications | Learned Publishing | crossref+openalex+semantic_scholar | missing | 43 | uncategorized
+Trying to Clear Up the Fog of Copyright Protection for Works of Applied Art | Journal of Scholarly Publishing | crossref+openalex+semantic_scholar | academic_publishing | 47 | blocked by score threshold
+“People in the City Don’t Understand”: Climate Change, Book Chats, and Young Adult Readers in the Mallee | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 39 | uncategorized
+Crowdfunding Platforms in the Lithuanian Book Publishing Market: An Empirically Grounded Typology of Book Producers and Platform Compatibility | Publishing Research Quarterly | crossref+openalex+semantic_scholar | missing | 33 | uncategorized
